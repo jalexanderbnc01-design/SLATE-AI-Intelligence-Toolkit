@@ -1,0 +1,14 @@
+{
+  "toolkit": "SLATE AI — Intelligence Toolkit",
+  "version": "2.4.0",
+  "challenges": [
+    { "id": "05", "name": "Story Intelligence", "status": "COMPLETE" },
+    { "id": "06", "name": "HTML Design Engine", "status": "COMPLETE" },
+    { "id": "19", "name": "Explanation Studio", "status": "COMPLETE" },
+    { "id": "20", "name": "AI Evaluation Workbench", "status": "COMPLETE" },
+    { "id": "25", "name": "Execution Inspector", "status": "COMPLETE" },
+    { "id": "39", "name": "Ten-Slide Pitch Studio", "status": "COMPLETE" }
+  ],
+  "ollamaEndpoint": "http://127.0.0.1:11434",
+  "reviewedAt": "2026-12-08T19:04:03-08:00"
+}

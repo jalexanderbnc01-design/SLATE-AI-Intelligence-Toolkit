@@ -1,0 +1,6 @@
+{
+  "name": "SLATE AI — Intelligence Toolkit",
+  "description": "Production-grade intelligence toolkit supporting six Handshake challenges for Slate AI: Writing Intelligence, Prototype Studio, Explanation Studio, AI Evaluation Workbench, Execution Inspector, and Presentation Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
